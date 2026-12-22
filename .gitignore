@@ -1,0 +1,76 @@
+﻿# Dependencies
+node_modules/
+*/node_modules/
+vendor/
+venv/
+.venv/
+env/
+.env/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+secrets*.json
+
+# Build output and framework caches
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.cache/
+.parcel-cache/
+.vite/
+.expo/
+.expo-shared/
+storybook-static/
+.svelte-kit/
+.nuxt/
+.angular/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+
+# Rust / Java / .NET / native builds
+target/
+bin/
+obj/
+.gradle/
+
+# Logs, temporary files, local databases
+*.log
+*.tmp
+*.temp
+*.sqlite
+*.sqlite3
+*.db
+tmp/
+temp/
+
+# Package-manager generated lockfile requested by user
+package-lock.json
+
+# Preserved nested Git metadata (source is tracked by the parent project)
+.git.nested-backup/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.swp
+*.swo
